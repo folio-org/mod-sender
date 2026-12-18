@@ -1,6 +1,7 @@
 ## v1.16.0-SNAPSHOT
 
 ### Features
+* Add DeployConfig.json (ADR-0013 Configuration Management) ([MODSENDER-96](https://folio-org.atlassian.net/browse/MODSENDER-96))
 * Add text-notify delivery channel ([MODSENDER-86](https://folio-org.atlassian.net/browse/MODSENDER-86))
 
 
